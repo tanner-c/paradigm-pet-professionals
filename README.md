@@ -6,6 +6,9 @@ This is the official website for Paradigm Pet Professionals, your trusted source
 
 This project was completed as a school assignment, and demonstrates proficiency in React, TypeScript, and Tailwind CSS.
 
+## Screenshot
+![Paradigm Pet Professionals Screenshot](./docs/home.png)
+
 ## Features
 
 - Informative blog posts on various pet care topics
